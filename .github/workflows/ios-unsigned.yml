@@ -19,7 +19,8 @@ permissions:
 jobs:
   lint:
     name: Parse + self-test checks (Linux)
-    runs-on: ubuntu-latest
+    # Pinned: ubuntu-latest moved to 26.04, which setup-swift@v2 rejects.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
 
